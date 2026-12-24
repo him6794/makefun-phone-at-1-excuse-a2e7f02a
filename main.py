@@ -1,8 +1,7 @@
 import os
 
 MESSAGE = (
-    "I died at 1% on purpose \u2014 someone had to save you from sending that "
-    "text you would definitely regret by morning."
+    "I died at 1% so you wouldn't send \"we need to talk\" at midnight and wake up regretting every word of it."
 )
 
 def main():
